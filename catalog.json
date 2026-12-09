@@ -41,7 +41,7 @@
   {
     "id": "picoyfama",
     "title": "Pico y Fama",
-    "subtitle": "Diviertete descifrando el código y compite con tus amigos.",
+    "subtitle": "Diviértete descifrando el código y compite con tus amigos.",
     "category": "Apps Android",
     "type": "android-apk",
     "version": "v1.0.0",
@@ -63,5 +63,18 @@
     "description": "Sitio web para muestras de los proyectos realizados de forma independiente uno de nuestros líderes; catálogo interactivo de proyetos, información operativa y diseño adaptado a cualquier pantalla.",
     "downloadUrl": "https://chaiamaster.github.io/ingisaiasgamarraportafolio.github.io",
     "icon": "./assets/media/icons/ingigamarra.png"
+  },
+  {
+    "id": "swipecleangallery",
+    "title": "SwipeClean Gallery",
+    "subtitle": "Limpia tu galería de fotos deslizando",
+    "category": "Apps Android",
+    "type": "android-apk",
+    "version": "v1.0.0",
+    "size": "23.4 MB",
+    "updatedAt": "09 Dic 2026",
+    "description": "Borra las fotos inútiles de tu galería deslizando a la izquierda y mantén sólo las que si quieres conservar. Guarda lo valioso y no gastes espacio en basura.",
+    "downloadUrl": "https://github.com/ChaiaMaster/SerTec_Store/releases/download/SwipeCleanGallery/SwipeClean.Gallery_1.0.apk",
+    "icon": "./assets/media/icons/SwipeCleanGallery.png"
   }
 ]
